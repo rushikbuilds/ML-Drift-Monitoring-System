@@ -67,7 +67,7 @@ def timeline() -> None:
     a1.axhline(f["baseline_accuracy"].iloc[0] - 0.05, color=RED, ls=":", lw=0.8)
     a1.set_ylabel("Accuracy")
     a2.plot(f["batch"], f["watch_ratio"], color=BLUE, lw=1.0, label="Drift watch")
-    a2.plot(f["batch"], f["harm_ratio"], color=ORANGE, lw=1.0, label="Harm warning")
+    a2.plot(f["batch"], f["harm_ratio"], color=ORANGE, lw=1.0, label="Harm tier")
     a2.axhline(1.0, color=GRAY, lw=0.8)
     a2.set_ylabel("Score / threshold")
     a2.set_xlabel("Batch")
